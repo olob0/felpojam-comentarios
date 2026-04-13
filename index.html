@@ -173,7 +173,7 @@
             * Os comentários foram processados com dados de antes da análise dos jurados, então alguns jogos podem não existir mais no site da jam.
         </p>
 
-        <div id="stats" class="flex items-center justify-center gap-5 mt-6 text-sm md:text-base"></div>
+        <div id="stats" class="flex items-center justify-center flex-wrap gap-5 mt-6 text-sm md:text-base"></div>
     </section>
 
     <main id="comments-root" class="max-w-5xl mx-auto px-5 pb-20 space-y-2"></main>
@@ -238,7 +238,7 @@
                     const fileHeader = document.createElement('div');
                     fileHeader.className = 'file-header py-2.5 px-3';
                     fileHeader.innerHTML = `
-                        <span class="font-mono text-base inline-flex items-center gap-2 text-sub">
+                        <span class="font-mono text-base inline-flex items-center gap-2 text-sub break-all">
                             <i class="fa-solid fa-code text-sm text-accent/60"></i>
                             ${escapeHtml(filePath)}
                         </span>
