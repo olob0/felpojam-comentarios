@@ -60,9 +60,6 @@
             "codebase/canvas_layer.gd": [
                 "# A MÁGICA ACONTECE AQUI MEUS BORTHERS:"
             ],
-            "codebase/lugarpraenviar.gd": [
-                "# TOCA O SOM AQUI!"
-            ],
             "codebase/node_3d.gd": [
                 "# Agora a checagem funciona yey!"
             ]
@@ -109,9 +106,6 @@
             ],
             "source/addons/dialogic/Modules/Variable/variables_editor/variable_tree.gd": [
                 "# There might be a better way but who cares..."
-            ],
-            "source/addons/dialogic/Editor/Common/update_install_window.gd": [
-                "# 😎 You are using the WIP branch!\\nSeems like you are using a version that isn't even released yet. Be careful and give us your feedback ;)\""
             ],
             "source/scripts/player.gd": [
                 "#print(\"PORRA\")",
@@ -220,15 +214,6 @@
             ]
         }
     },
-    "cfbec48e-0931-40e6-bc28-8dcdb552dbd1": {
-        "name": "Casos de Carimbia",
-        "team_name": "Molhos Mortais",
-        "files": {
-            "codebase/CustomResources/Shaders/tilt.gdshader": [
-                "// Hey this is Hei! This shader \"fakes\" a 3D-camera perspective on CanvasItems."
-            ]
-        }
-    },
     "85c07ab5-ba10-4567-9d98-f8fae934dfa2": {
         "name": "Conformidade",
         "team_name": "haumea",
@@ -304,20 +289,6 @@
             ]
         }
     },
-    "9d28d1c8-805c-4987-a81e-128cb01712ea": {
-        "name": "Carimbolas",
-        "team_name": "BluStar Inc.",
-        "files": {
-            "carimbolas/scripts/player.gd": [
-                "#d62411]CARIMBADO!!![/color][/wave]\",",
-                "#d62411]BLOQUEADO!!![/color][/wave]\",",
-                "#d62411]NEGADO!!![/color][/wave]\",",
-                "#d62411]ANIQUILADO!!![/color][/wave]\",",
-                "#d62411]MASSACRADO!!![/color][/wave]\",",
-                "#d62411]AAAAAAAAAA!!![/color][/wave]\"]"
-            ]
-        }
-    },
     "16870623-29fd-49d1-b5e4-b6942fc05ff6": {
         "name": "Carimbo X Rei",
         "team_name": "Equipe sem Equipe",
@@ -342,18 +313,6 @@
             ],
             "Escrivaneios-Código/scenes/cena_jogo/mesa_de_trabalho.gd": [
                 "# duvidoso :P"
-            ],
-            "Escrivaneios-Código/scripts/tutorialzinho.gd": [
-                "#fe3867][font_size=42]EQUIPEZINHA[/font_size][font_size=32]INHA[/font_size][font_size=22]INHA[/font_size] :)[/color][/font]"
-            ]
-        }
-    },
-    "869b2a3d-fd44-417b-96af-b36a8fb2257a": {
-        "name": "Carimbarias",
-        "team_name": "Sabão de manga",
-        "files": {
-            "carimbas-ultimo-sonho/Assets/Scripts/Uso unico/area_entrega.gd": [
-                "#print(\"REPROVADO\")"
             ]
         }
     },
@@ -532,9 +491,6 @@
             "source/projeto-felpo-jam/global.gd": [
                 "#eu sei eu sei não julgue to com preguiça de fazer uma list pra ter um inventario decente eu odeio pythom"
             ],
-            "source/projeto-felpo-jam/Scripts/vaca_03.gd": [
-                "#vaca falando com o alien"
-            ],
             "source/projeto-felpo-jam/Scripts/vaca_01.gd": [
                 "#vaca esse capim ta muito bom"
             ],
@@ -558,9 +514,6 @@
             ],
             "FelpoJam2026/scripts/global/player_data.gd": [
                 "# Pra ser mais seguro dslkjghfldkjsg"
-            ],
-            "FelpoJam2026/scripts/global/global.gd": [
-                "##acho que isso nem ta usando ne? pode apagar"
             ]
         }
     },
