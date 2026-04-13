@@ -1,0 +1,744 @@
+{
+    "f9e9a9f0-39c7-4da2-9d2b-c39b98f858c8": {
+        "name": "Guerra dos Carimbos",
+        "team_name": "Nbs do rock",
+        "files": {
+            "source/Scripts/Controller/Combat States/select_unit_state.gd": [
+                "# Tá um pouquinho hard coded mas vambora"
+            ]
+        }
+    },
+    "5c5e67a5-281d-486a-91f6-c1cb1d1b98b8": {
+        "name": "Gyotaku",
+        "team_name": "Peixe",
+        "files": {
+            "codebase/scenes/game/Game.gd": [
+                "# didn't catch anything :(",
+                "# no fish for you"
+            ]
+        }
+    },
+    "213c5830-0e7a-415b-906e-307bbbea096d": {
+        "name": "Ateliê de Cartas",
+        "team_name": "astroFrog",
+        "files": {
+            "felpojam/source/game/letters-felpojam/addons/dictionary_inspector/elements/tensor_property_editor.gd": [
+                "# Based",
+                "# That's not the biggest type now...",
+                "# Absolute unit."
+            ],
+            "felpojam/source/game/letters-felpojam/addons/dictionary_inspector/elements/base_property_editor.gd": [
+                "# This big boy will handle the distinction.",
+                "# This big boy will also handle the distinction."
+            ],
+            "felpojam/source/game/letters-felpojam/addons/inspector_tabs/inspector_tabs.gd": [
+                "# Not sure what class this is. But it seems to break things."
+            ]
+        }
+    },
+    "84d54207-cfb9-4398-b9e4-987e2f637098": {
+        "name": "Sapecarimbo - GIRINO RUN",
+        "team_name": "Cururu Games",
+        "files": {
+            "Carimbosapo/Code/Data/ItemCollection.gd": [
+                "#Laziness..................."
+            ],
+            "Carimbosapo/Code/Gameplay/ItemController/ItemLoader.gd": [
+                "#man... this is cursed",
+                "# keeping local variables to it's own scope it's a marvelous thing is it not? HAAAAAAAAAAHAHAHAHAHA"
+            ],
+            "Carimbosapo/Code/Utils/ValueCompareEmiter.gd": [
+                "#i fogor",
+                "#pretend i'm a private method"
+            ]
+        }
+    },
+    "329fa955-a556-424b-875b-65276707253c": {
+        "name": "cArImbo",
+        "team_name": "Os Andrézitos",
+        "files": {
+            "codebase/canvas_layer.gd": [
+                "# A MÁGICA ACONTECE AQUI MEUS BORTHERS:"
+            ],
+            "codebase/lugarpraenviar.gd": [
+                "# TOCA O SOM AQUI!"
+            ],
+            "codebase/node_3d.gd": [
+                "# Agora a checagem funciona yey!"
+            ]
+        }
+    },
+    "d44e86e4-f3e8-4da4-bd4b-6a6430857ff5": {
+        "name": "sem.",
+        "team_name": "noDev",
+        "files": {
+            "felpo-jam-no-dev-team/scripts/shaders/eye_clossing_vignette.gdshader": [
+                "// Shaders são dificéis"
+            ],
+            "felpo-jam-no-dev-team/scripts/components/stamps/stamp_manager/stamps_manager.gd": [
+                "## ENJAMBRAMENTO DESGRAÇADO"
+            ]
+        }
+    },
+    "0416c611-9e7a-431e-8a32-8dea7beaa1bc": {
+        "name": "Uvita e os Carimbos Mágicos",
+        "team_name": "Papitas Studio",
+        "files": {
+            "uvita/Scripts/controlador_herdar.gd": [
+                "## BOMBA"
+            ],
+            "uvita/Cenas/dungeon_3.gd": [
+                "## CAIU DE CIMA",
+                "## CAIU NAO DE CIMA"
+            ]
+        }
+    },
+    "02b2e940-b048-4934-a748-574b8ea56a85": {
+        "name": "Veredictum",
+        "team_name": "Cats & Cookies",
+        "files": {
+            "source/addons/dialogic/Example Assets/default_event.gd": [
+                "# I have no idea how this event works ;)"
+            ],
+            "source/scripts/creditos.gd": [
+                "#print(\"CU\")",
+                "#print(\"CU2\")"
+            ],
+            "source/addons/dialogic/Modules/Character/subsystem_portraits.gd": [
+                "# In that case, just give up."
+            ],
+            "source/addons/dialogic/Modules/Variable/variables_editor/variable_tree.gd": [
+                "# There might be a better way but who cares..."
+            ],
+            "source/addons/dialogic/Editor/Common/update_install_window.gd": [
+                "# 😎 You are using the WIP branch!\\nSeems like you are using a version that isn't even released yet. Be careful and give us your feedback ;)\""
+            ],
+            "source/scripts/player.gd": [
+                "#print(\"PORRA\")",
+                "#print(\"PQP\")",
+                "# Limita a visão para cima/baixo para o jogador não virar contorsionista (entre -89 e 89 graus)"
+            ]
+        }
+    },
+    "c05ce5cb-e5a4-4be9-a933-2aa2e9304f7f": {
+        "name": "Esmaga Rabisco",
+        "team_name": "Luh",
+        "files": {
+            "carimbo/Scripts/enemy.gd": [
+                "#movimento barata tonta"
+            ]
+        }
+    },
+    "d22119fc-7aa6-4ee6-88c0-d30763c2c59b": {
+        "name": "Formiga Barito",
+        "team_name": "Bibolinos Suprimidos",
+        "files": {
+            "bichocorreio/script/cards/cardclass.gd": [
+                "# BOLAS?!?!!"
+            ],
+            "bichocorreio/script/managers/CardManager.gd": [
+                "# BOOOOOOOOOOOOOLAAAAAAAAAAAAAAAAAAAS???!!!???"
+            ]
+        }
+    },
+    "2f11590d-2d86-4948-a35d-831850fc7aba": {
+        "name": "Pirio",
+        "team_name": "Urso minhoco",
+        "files": {
+            "source/Scripts/Global/controle_audio.gd": [
+                "# 2. função que transforma o valor linear em um valor que o ouvido humano burro consiga houvirr"
+            ]
+        }
+    },
+    "6479e82f-4ac9-4e19-a283-f75364483344": {
+        "name": "EmpaCoTour",
+        "team_name": "Frenzies",
+        "files": {
+            "codebase/Scripts/Components/drag_component.gd": [
+                "# Se me perguntar, nem eu vou saber explicar o que tá rolando aqui"
+            ],
+            "codebase/Scripts/Endings/worse_ending.gd": [
+                "## Definitivamente tinha como fazer um switch case pra isso mas sem tempo irmão"
+            ],
+            "codebase/Scripts/Resources/package_document_resource.gd": [
+                "# DESLIGADO POR SER INJUSTO"
+            ]
+        }
+    },
+    "f17e7b7e-7558-4ebf-8301-c53daa9c8ec7": {
+        "name": "CarimboCalípse",
+        "team_name": "Café e Leite",
+        "files": {
+            "Projeto/zumbiscerto.gd": [
+                "#print(\"aaaaaaaaaaaaaaaaaaaaaa\")"
+            ],
+            "Projeto/bossbatalha.gd": [
+                "#print(\" vida aaaa\")"
+            ],
+            "Projeto/playerfaselapis.gd": [
+                "#pq q isso da play no ar invés do chão aaaaaaaaaaa",
+                "# VIDA VIDA VIDA VIDA VIDA VIDA VIDA VIDA VIDA VIDA VIDA VIDA VIDA VIDA VIDA VIDA"
+            ],
+            "Projeto/character_body_2d.gd": [
+                "#------------------------------------------------ocodigocertotavaaquiantes"
+            ]
+        }
+    },
+    "7bbae69b-7644-4e67-b993-69db1c33807d": {
+        "name": "Seguros Rápido e Fácil 100% Garantidp",
+        "team_name": "Xalix77",
+        "files": {
+            "felpo-jam/Cenas/rodada.gd": [
+                "# Sou inexperiente em GODOT, ett fiz essa gambiarra monstra"
+            ],
+            "felpo-jam/scripts/gerador_pedido.gd": [
+                "# Preencher preguiça"
+            ],
+            "felpo-jam/Cenas/menu.gd": [
+                "# Navegar menus com a mesma gambiarra do anterior"
+            ]
+        }
+    },
+    "15074a13-1196-4461-aac7-03764cb3f1d0": {
+        "name": "Carimbojutsu",
+        "team_name": "Team Catfishy",
+        "files": {
+            "source/stamp-ninja/scripts/level_logic.gd": [
+                "## i fucking hate working with canvaslayer"
+            ],
+            "source/stamp-ninja/scripts/player.gd": [
+                "#print(\"CALMA LÁ PORRA\")"
+            ]
+        }
+    },
+    "4ccdbe6d-4384-4d15-83bd-a5ed499868b1": {
+        "name": "Stamp Rally - A Caçada por Carimbos",
+        "team_name": "terceiro impacto games",
+        "files": {
+            "scripts/main.gd": [
+                "#haha get it? debug node"
+            ]
+        }
+    },
+    "cfbec48e-0931-40e6-bc28-8dcdb552dbd1": {
+        "name": "Casos de Carimbia",
+        "team_name": "Molhos Mortais",
+        "files": {
+            "codebase/CustomResources/Shaders/tilt.gdshader": [
+                "// Hey this is Hei! This shader \"fakes\" a 3D-camera perspective on CanvasItems."
+            ]
+        }
+    },
+    "85c07ab5-ba10-4567-9d98-f8fae934dfa2": {
+        "name": "Conformidade",
+        "team_name": "haumea",
+        "files": {
+            "jogofelpe/Scripts/task_decoracao.gd": [
+                "##lixo (nao sei mudar o nome)"
+            ]
+        }
+    },
+    "78b972e6-6bcd-45ee-867f-0fdf4aff8999": {
+        "name": "Elo e a Lenda do Pirata Carimbeiro",
+        "team_name": "OH MAH GAMES",
+        "files": {
+            "codebase/shaders/sharpbilinear.glsl": [
+                "// stupid GLES"
+            ]
+        }
+    },
+    "a8e4b515-a1b5-4a38-ba2e-305ee190674c": {
+        "name": "Stampstep",
+        "team_name": "Pimpins",
+        "files": {
+            "source/scripts/base_character.gd": [
+                "# esse é o código mais feio do projeto e um dos mais feios da minha carreira"
+            ],
+            "source/scripts/checkpoint.gd": [
+                "# animação muito foda de pulo quando ativa"
+            ],
+            "source/scripts/level_transition.gd": [
+                "# estado inicial legalzinho (flutuando ou algo assim)",
+                "# o ideal era ter um jeito menos gambiarra de saber se é o player, mas por enquanto é isso tbm fodase"
+            ],
+            "source/scripts/pause_menu.gd": [
+                "# hover muito foda"
+            ],
+            "source/scripts/grid_snapper.gd": [
+                "## ESSA MERDA ABAIXO NÃO ESTÁ FUNCIONANDO, VERIFICAR O PQ"
+            ]
+        }
+    },
+    "d1bb2b8c-620c-4221-aef7-cb4ac8c1e69c": {
+        "name": "Carimbágico",
+        "team_name": "Brave",
+        "files": {
+            "source/scenes/gameplay/NPCManager.gd": [
+                "# AQUIAUFIAWSEJMV AW(EOUTV(AWETUJ(VBAW"
+            ]
+        }
+    },
+    "5492e9e3-ce51-40f5-9792-eda67b33ae2e": {
+        "name": "Stampaper Escape",
+        "team_name": "Ponto Sem Vírgula",
+        "files": {
+            "FelpoJamPSV/craft.gd": [
+                "#------APENAS AS REFERENCIAS AKI----------- eba",
+                "#ROSA FELPSSSSSSSSSSSSSSSSSSSSSS",
+                "#-------CODIGO NORMAL---------- totalmente normal-nem um pouco mal feito"
+            ],
+            "FelpoJamPSV/movimentação.gd": [
+                "#TEMPOOOOO"
+            ],
+            "FelpoJamPSV/GameManager.gd": [
+                "#CODIGO PREGUIçOSO MAS TA BOM O DESESPERO È MAIOR"
+            ]
+        }
+    },
+    "bee3f9f5-eee2-480f-9ef0-c3f4397af45a": {
+        "name": "A.M.I.L.T.O.M. - Amiltom: Mediação interplanetária Legal do Tratado de Organização Mundial",
+        "team_name": "Zens Zivint",
+        "files": {
+            "FelpoJam_Carimbo/Scripts/movimentacao.gd": [
+                "# confia ele funciona"
+            ]
+        }
+    },
+    "9d28d1c8-805c-4987-a81e-128cb01712ea": {
+        "name": "Carimbolas",
+        "team_name": "BluStar Inc.",
+        "files": {
+            "carimbolas/scripts/player.gd": [
+                "#d62411]CARIMBADO!!![/color][/wave]\",",
+                "#d62411]BLOQUEADO!!![/color][/wave]\",",
+                "#d62411]NEGADO!!![/color][/wave]\",",
+                "#d62411]ANIQUILADO!!![/color][/wave]\",",
+                "#d62411]MASSACRADO!!![/color][/wave]\",",
+                "#d62411]AAAAAAAAAA!!![/color][/wave]\"]"
+            ]
+        }
+    },
+    "16870623-29fd-49d1-b5e4-b6942fc05ff6": {
+        "name": "Carimbo X Rei",
+        "team_name": "Equipe sem Equipe",
+        "files": {
+            "player.lua": [
+                "-- n deveria deixar isso aqui :p sla se eu mudo, n quero ficar pensando mt emm arquiteturaa, só 11 dias pô"
+            ],
+            "entity3D.lua": [
+                "-- se eu fizesse isso em código final eu teria vergonha kk, 2 dx, 2 dy... "
+            ],
+            "cutscene.lua": [
+                "-- acho q é um nome ruim '-'"
+            ]
+        }
+    },
+    "7085bfd8-5d07-4d20-a7eb-7508a9c9a862": {
+        "name": "Escrivaneios",
+        "team_name": "Equipezinha-inha",
+        "files": {
+            "Escrivaneios-Código/addons/dialogue_manager/utilities/dialogue_cache.gd": [
+                "# Still working on it. Try again later."
+            ],
+            "Escrivaneios-Código/scenes/cena_jogo/mesa_de_trabalho.gd": [
+                "# duvidoso :P"
+            ],
+            "Escrivaneios-Código/scripts/tutorialzinho.gd": [
+                "#fe3867][font_size=42]EQUIPEZINHA[/font_size][font_size=32]INHA[/font_size][font_size=22]INHA[/font_size] :)[/color][/font]"
+            ]
+        }
+    },
+    "869b2a3d-fd44-417b-96af-b36a8fb2257a": {
+        "name": "Carimbarias",
+        "team_name": "Sabão de manga",
+        "files": {
+            "carimbas-ultimo-sonho/Assets/Scripts/Uso unico/area_entrega.gd": [
+                "#print(\"REPROVADO\")"
+            ]
+        }
+    },
+    "17002ef7-6976-4c43-b486-1623be2c416a": {
+        "name": "Só falta o Carimbo!",
+        "team_name": "Sapatos Loucos",
+        "files": {
+            "felpojam-master/scripts/missions.gd": [
+                "## He asked player to ask him to enter the office lol"
+            ]
+        }
+    },
+    "b0575a32-0644-4b61-a083-a13b340503c3": {
+        "name": "Pendente",
+        "team_name": "Quero-Quero",
+        "files": {
+            "source/scripts/globals.gd": [
+                "## transforam a resina em um pombo!"
+            ],
+            "source/scripts/extras.gd": [
+                "# escrevendo isso faltando uma hr kk"
+            ],
+            "source/scripts/mouse_move_component.gd": [
+                "# This poor character never learned how to jump"
+            ]
+        }
+    },
+    "560e1373-ff04-4791-8176-b71bd52a8ed8": {
+        "name": "Projeto Ember",
+        "team_name": "Tapiokatz",
+        "files": {
+            "source/Projeto Ember/scripts/health.gd": [
+                "# cura e da dano ai toma",
+                "# funs pra desenhar bagulhos BIZARROS"
+            ],
+            "source/Projeto Ember/scripts/lampinho.gd": [
+                "# Tu percebe a gravidade ou achaq ta de boas ainda?",
+                "# Eu odeio fazer movimentação e colisão,",
+                "# mexi nesse código tantas vezesq começou",
+                "# a deixar de fazer sentido, acho bomq o eu",
+                "# de amanhã consiga decifrar"
+            ],
+            "source/Projeto Ember/scripts/player.gd": [
+                "# As coisa cai - isaac newton",
+                "# pula gatinha pula"
+            ]
+        }
+    },
+    "cba5eaf8-808a-427e-b8a5-6a50db9c5d67": {
+        "name": "Redacted Burnout",
+        "team_name": "Balão Suspeito",
+        "files": {
+            "codebase/RedactedBurnout/Singleton/SignalManager.cs": [
+                "// Eu to cansado pra krl já pqp nao aguento mais"
+            ]
+        }
+    },
+    "ac438a38-278d-45a5-a55a-d38adc8a4524": {
+        "name": "O Limbo de Anny",
+        "team_name": "Lihed",
+        "files": {
+            "codebase/O_Limbo_de_Anny/Cenas/Cena001_7/Scripts/CutScene.gd": [
+                "#Cena do Gato puto >=[",
+                "# Cena da Anny Escovando os dentes Shx SHx Shx..."
+            ]
+        }
+    },
+    "1e25c65e-9f19-4c0f-b1b2-163762df2f5b": {
+        "name": "Ordem e Registro",
+        "team_name": "rosso sangue",
+        "files": {
+            "codebase/fake-id-simulator/Scripts/draw_module.gd": [
+                "#Thank you mister Bresenham!!!"
+            ],
+            "codebase/fake-id-simulator/Scripts/focusable_module.gd": [
+                "# it's really sad how bad it is. i challenge you to fix it T.T"
+            ],
+            "codebase/fake-id-simulator/Scenes/Documents/doc_birth_certificate.gd": [
+                "## Oh my god vvvvvv sem palavras pra essa atrocidade >*O*<"
+            ],
+            "codebase/fake-id-simulator/Scenes/Documents/doc_photo_to_cut.gd": [
+                "## Bad but, well, its a gamejam after all"
+            ]
+        }
+    },
+    "cb7d5d7e-eca8-4406-adf7-6878189357f3": {
+        "name": "Dr. Stamp",
+        "team_name": "Arbd Games",
+        "files": {
+            "source/raylib.h": [
+                "// It's lonely here..."
+            ]
+        }
+    },
+    "4cc12fa9-216c-4fa9-84e2-9648734ba5f8": {
+        "name": "Carimbadas Rítmicas",
+        "team_name": "Shining Star",
+        "files": {
+            "felpojam/Scenes/Overworld/Player/player.gd": [
+                "# ---> Funções iradas pra fazer o player parar de andar sla que nome coloco aqui feijoada <---"
+            ]
+        }
+    },
+    "979e8f9e-d0ae-4336-bd5e-d35a91746efc": {
+        "name": "Carimbonk",
+        "team_name": "Caveiras Confusas",
+        "files": {
+            "scripts/waves.gd": [
+                "#label pra ROUND 1 nota: (nao pode ingles :(   "
+            ],
+            "scripts/movimentacao3d.gd": [
+                "#nó connectado ? MEUDEUS FUNCIONOU (att: terminei isso as 2:41 da manhã do dia 26... ",
+                "#enquanto escutava kasane teto)",
+                "#??????????"
+            ],
+            "scripts/sair.gd": [
+                "#tudo criptomatado no maior criptomate"
+            ]
+        }
+    },
+    "26b73a47-2c4f-41a5-9fdf-51b2ef3db5b4": {
+        "name": "Leaper Mark",
+        "team_name": "Espadas e magos",
+        "files": {
+            "source/espadas-e-magos/Scripts/player.gd": [
+                "#aumenta a velocidade (eu ja refiz esse codigo umas 5 vezes kkkkkk)"
+            ],
+            "source/espadas-e-magos/Scripts/Interfaces/level_timer.gd": [
+                "#EU SEI QUE TO FAZENDO UM SCRIPT DE TIMER EM UM NODE DE TIMER",
+                "#Essa e a forma mais rapida que achei pra substituir esse sistema hauhauhau"
+            ]
+        }
+    },
+    "8255a527-36c3-4e7e-84db-f94f91aca31d": {
+        "name": "Desiderium",
+        "team_name": "Mafagafos",
+        "files": {
+            "FelpoJam-Game/felpo-jam-game/Scripts/Core/dialogue_manager.gd": [
+                "#Deus fazendo biquinho"
+            ]
+        }
+    },
+    "47d9d1b7-5b2f-44f8-be63-00047d81d316": {
+        "name": "Karimbu",
+        "team_name": "Despreparados Studio",
+        "files": {
+            "karimbu/scripts/inventario.gd": [
+                "#quem ta com o editor aberto aí",
+                "#oiii to precisando de dinheiro me deixa ganhar"
+            ]
+        }
+    },
+    "17fb1d62-d6b1-4a06-afbc-de3e417cb3cc": {
+        "name": "CONJUROS e Invocação Monetária",
+        "team_name": "noppenopepeppenope",
+        "files": {
+            "FelpoJamCarimbo/ROOMS/mainRoom.gd": [
+                "#why is this here"
+            ],
+            "FelpoJamCarimbo/_MANAGER/Signals.gd": [
+                "# mouse in inkpad range what the fucl is this"
+            ],
+            "FelpoJamCarimbo/_MANAGER/globals.gd": [
+                "#last resort bc im going craz"
+            ],
+            "FelpoJamCarimbo/SCENES/CARIMBO/carimbo.gd": [
+                "#press the thing cursed four variable check",
+                "#curse of another 3 variable check bc no time"
+            ]
+        }
+    },
+    "e85f2d09-f44b-4932-b037-588d08c72c12": {
+        "name": "Carimbus: Entregalia Especialis",
+        "team_name": "Hakasoft",
+        "files": {
+            "source/projeto-felpo-jam/global.gd": [
+                "#eu sei eu sei não julgue to com preguiça de fazer uma list pra ter um inventario decente eu odeio pythom"
+            ],
+            "source/projeto-felpo-jam/Scripts/vaca_03.gd": [
+                "#vaca falando com o alien"
+            ],
+            "source/projeto-felpo-jam/Scripts/vaca_01.gd": [
+                "#vaca esse capim ta muito bom"
+            ],
+            "source/projeto-felpo-jam/Scripts/player.gd": [
+                "#EUTOMALUCAAAAAAAAAAAAAAA"
+            ]
+        }
+    },
+    "27e64793-ab64-4131-98f8-2939e3deee74": {
+        "name": "Runecure",
+        "team_name": "Bruxas da madrugada",
+        "files": {
+            "FelpoJam2026/scenes/days/tutorial.gd": [
+                "# é sempre essa merda de process frame. se fuder viu"
+            ],
+            "FelpoJam2026/ui/paint_minigame_ui.gd": [
+                "# ALERTA DE CÓDIGO RUIM:"
+            ],
+            "FelpoJam2026/scenes/paint_gameplay/hand.gd": [
+                "# Isso daqui é uma nojera, mas é o que tem pra hoje :/"
+            ],
+            "FelpoJam2026/scripts/global/player_data.gd": [
+                "# Pra ser mais seguro dslkjghfldkjsg"
+            ],
+            "FelpoJam2026/scripts/global/global.gd": [
+                "##acho que isso nem ta usando ne? pode apagar"
+            ]
+        }
+    },
+    "da0ce0c1-c3d3-413b-926a-506768951233": {
+        "name": "Processo Seletivo",
+        "team_name": "Duendes Perdidos",
+        "files": {
+            "FelpoJam/Scripts/gerenciador_jogo.gd": [
+                "#filho do dono",
+                "#trio parada dura",
+                "#juntos e misturados",
+                "#complo",
+                "#desigualdade salarial"
+            ]
+        }
+    },
+    "198ce2f6-12aa-4e40-90fc-d25c7b024aa2": {
+        "name": "Carimbada",
+        "team_name": "Besties",
+        "files": {
+            "carimbada/scripts/scared_button.gd": [
+                "# cute wiggle",
+                "# shy shrink back"
+            ],
+            "carimbada/scripts/global.gd": [
+                "# all of that abstraction just for this"
+            ],
+            "carimbada/scripts/main_paper.gd": [
+                "# this is crazy behaviour to memorize lol"
+            ]
+        }
+    },
+    "25bc2ed8-416a-4e1d-8c60-bfa67c7449b1": {
+        "name": "Deu a louca no Imperador",
+        "team_name": "Moon Mind Studio",
+        "files": {
+            "source/Scripts/Stamps/Stamp.cs": [
+                "//NADA."
+            ]
+        }
+    },
+    "fb83a479-de3f-41d9-8604-820c97ff4ec2": {
+        "name": "Carimbandista",
+        "team_name": "Tacos Pixelados",
+        "files": {
+            "source/scripts/Bruxa_prefeita.gd": [
+                "#Carimbou d+"
+            ]
+        }
+    },
+    "08f308f4-5408-49fd-8737-fa880b15ab4a": {
+        "name": "Menino e Banana",
+        "team_name": "LINCE",
+        "files": {
+            "source/felpo-jam/scripts/player.gd": [
+                "# Deslizar no gelo :D"
+            ]
+        }
+    },
+    "cc326886-e89b-4f1c-8f67-60da7ad1c628": {
+        "name": "Patatente: Gatice no escritório",
+        "team_name": "Neokat Café",
+        "files": {
+            "source/scenes/puzzles/captcha_script.gd": [
+                "# n ter ++ me deixa triste"
+            ],
+            "source/Scripts/global_script.gd": [
+                "#Vou deixar o nome pequeno, já tô a mais de 8h programando...n consigo pensar em legibilidade agr...foi mal sucoDeArgila"
+            ]
+        }
+    },
+    "92a197ad-a391-4472-9553-8b213940506f": {
+        "name": "Carimbos e Chapéus",
+        "team_name": "Cappello",
+        "files": {
+            "Piatto-Stamp-/scripts/systems/game_manager.gd": [
+                "# Fornello 3 ! ACABOU !"
+            ]
+        }
+    },
+    "65121038-107e-49af-a1ba-2b4f1968ada2": {
+        "name": "Próxima estação",
+        "team_name": "Gigantossauro",
+        "files": {
+            "felpojam--projeto-gigantossauro/Audio/music_manager.gd": [
+                "#region Não funciona como eu quero"
+            ]
+        }
+    },
+    "2e9f03ac-563f-47b2-b176-e36b6170fcb0": {
+        "name": "A CASA",
+        "team_name": "equipe desequipada",
+        "files": {
+            "scripts/mirror.gd": [
+                "# desculpa, isso ta um nojo, mas fucniona",
+                "# ta alto demais essa porra"
+            ],
+            "scripts/cardboard_box.gd": [
+                "# caxa n faz nada"
+            ],
+            "singletons/globals.gd": [
+                "# NÃO TA VOLTANDO O FOCO DO MOUSE NO JOGO, N SEI COMO ARRUMAR, FODASE",
+                "# ESSA PORRRA, APERTA O BOTÃO DO MENU MEMO NESSE CARALHO"
+            ],
+            "addons/fpc/character.gd": [
+                "# Let me explain that piece of code because it looks like it does the opposite of what it actually does.",
+                "# This code is extremely performant but it makes no sense.",
+                "# desculpa",
+                "# sobra nada pro betinha",
+                "# meu deus o que foi q eu criei"
+            ],
+            "addons/fpc/debug.gd": [
+                "# I have no idea what true and false does here, the function should be more specific"
+            ],
+            "scripts/world.gd": [
+                "# diario do dev morto de cansaço. agora são quase 3 da mnha, nao sei mais o que é pensar",
+                "# chamei a variável de pode falar em momento aleatorio mas isso nem faz sentido pq n é",
+                "# nem momento e nem aleatório. que mse em porta afial"
+            ],
+            "singletons/voices.gd": [
+                "# não tenho certeza se isso funciona direito, sçao 02:40 da",
+                "# manhã, ultimas horas pra entregar o jogo, e eu aqui, so a capa da gaita",
+                "# mds",
+                "# e todos viveram felizes para sempre"
+            ]
+        }
+    },
+    "5d3ad803-c646-49ca-b71b-fbc04d74650e": {
+        "name": "Grimórios do Valdo",
+        "team_name": "Sapo Games",
+        "files": {
+            "source/grimorium/Assets/Clientes/Cliente.gd": [
+                "# se isso nn funcionar eu vou ficar muito triset"
+            ],
+            "source/grimorium/Assets/Cenario/main.gd": [
+                "# Entregar o feitiço pronto nessa bosta que num funciona"
+            ]
+        }
+    },
+    "9a352881-5dd6-40fd-bfe1-fd3d3b3fbbed": {
+        "name": "Bapo Bapo Carimbos do Amor",
+        "team_name": "Chuva",
+        "files": {
+            "Bapo Bapo Carimbos do Amor/game/script.rpy": [
+                "#ato 2 da palhaçada acima",
+                "# letrinha maluca dos personagens e cores - Ato 2 ue como assim tem ato 2",
+                "#kkkkkk maior bobão desse felps"
+            ],
+            "Bapo Bapo Carimbos do Amor/game/options.rpy": [
+                "# Quick save é meio bobo e o autosave é chato, achei melhor tirar os dois logo de uma vez"
+            ]
+        }
+    },
+    "bb20a18d-6aad-4e2a-8b04-495f4e5f009a": {
+        "name": "Carimbado",
+        "team_name": "Colheita",
+        "files": {
+            "source/jogo-do-carimbo/Scripts/inventory_manager.gd": [
+                "#aqui a gente vai loadar o inventario pra começar tinindo no game com oq tu ja tinha"
+            ],
+            "source/jogo-do-carimbo/Scripts/pause_menu.gd": [
+                "#aqui é .get pq eu tinha esquecido de criar o bglh direto no arquivo, ai aqui já cria a primeira vez q tu abre com tudo no talo, agradeço homem do youtube por abrir minha mente",
+                "#vai se foder diogo"
+            ],
+            "source/jogo-do-carimbo/Scripts/bau.gd": [
+                "#nao ta funcionando a posicao do playeer aqui galerinha ajeitar dps fodase"
+            ],
+            "source/jogo-do-carimbo/Scripts/main_menu.gd": [
+                "#se n tiver save n da pra clicar em continuar, coisa facil rapaziada",
+                "#coisa facil apertou opção la, o menu fica invisivel e aparece as opções q tavam invi",
+                "#preciso nem explicar"
+            ],
+            "source/jogo-do-carimbo/Scripts/dialogo.gd": [
+                "#po tem nem mt oq explicar"
+            ],
+            "source/jogo-do-carimbo/Scripts/check_button.gd": [
+                "#Não é dificil galera se o botãozinho tiver ligado vai entrar em fullscreen"
+            ]
+        }
+    }
+}
